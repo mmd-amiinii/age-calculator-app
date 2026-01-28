@@ -1,0 +1,7 @@
+{
+    "name" : "my-project",
+    "version" : "1.0.0",
+    "scripts" : {
+        "dev" : "./tailwindcss -i ./src/input.css -o ./src/output.css --watch"
+    }
+}

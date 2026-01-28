@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="stylesheet" href="./style.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="./src/output.css">
+  <script src="./app.js" defer></script>
+  <title>Age calculator app</title>
+</head>
+<body class="h-screen flex justify-center items-center bg-[#f0f0f0] min-w-[375px]">
+  <div class="main-container min-w-[375px] size-full p-4 flex justify-center items-center">
+    <div class="calculator-container w-full min-w-[375px] max-w-[700px] rounded-[25px] rounded-br-[100px] sm:rounded-br-[130px] mx-auto py-[40px] sm:py-[60px] px-[18px] sm:px-[32px] md:px-[50px] bg-white">
+      <div class="inputs-container flex gap-[8px] sm:gap-[20px] flex-shrink w-full">
+        <div class="day-container flex flex-col items-start gap-1">
+          <label for="" class="text-[#716f6f] font-semibold text-sm sm:text-base">DAY</label>
+          <input id="day" class="day-input date-input w-[100px] h-[45px] sm:w-[150px] sm:h-[60px] border rounded-lg pl-4 font-semibold text-[#000000] text-[20px] hover:border-[#854dff] transition-colors sm:text-[24px] border-[#dbdbdb]" type="number" placeholder="DD">
+          <span class="valid-error font-[550] italic text-[10px] sm:text-[13px] mt-1 text-[#ff5757] hidden">Must be a valid day</span>
+          <span class="empty-error italic text-[10px] sm:text-[13px] font-[550] mt-1 text-[#ff5757] hidden">This field is required</span>
+        </div>
+        <div class="month-container flex flex-col items-start gap-1">
+          <label for="" class="text-[#716f6f] font-semibold text-sm sm:text-base">MONTH</label>
+          <input id="month" class="month-input date-input w-[100px] h-[45px] sm:w-[150px] sm:h-[60px] border rounded-lg pl-4 font-semibold text-[#000000] text-[20px] hover:border-[#854dff] transition-colors sm:text-[24px] border-[#dbdbdb]" type="number" placeholder="MM">
+          <span class="valid-error font-[550] italic text-[10px] sm:text-[13px] mt-1 text-[#ff5757] hidden">Must be a valid Month</span>
+          <span class="empty-error italic text-[10px] sm:text-[13px] font-[550] mt-1 text-[#ff5757] hidden">This field is required</span>
+        </div>
+        <div class="year-container flex flex-col items-start gap-1">
+          <label for="" class="text-[#716f6f] font-semibold text-sm sm:text-base">YEAR</label>
+          <input id="year" class="year-input date-input w-[100px] h-[45px] sm:w-[150px] sm:h-[60px] border rounded-lg pl-4 font-semibold text-[#000000] text-[20px] hover:border-[#854dff] transition-colors sm:text-[24px] border-[#dbdbdb]" type="number" placeholder="YYYY">
+          <span class="valid-error font-[550] italic text-[10px] sm:text-[13px] mt-1 text-[#ff5757] hidden">Must be in the past</span>
+          <span class="empty-error italic text-[10px] sm:text-[13px] font-[550] mt-1 text-[#ff5757] hidden">This field is required</span>
+        </div>
+      </div>
+      <div class="age-calculate-btn w-full h-[50px] mt-[35px] relative">
+        <div class="btn-container size-[50px] sm:size-[65px] md:size-[90px] rounded-full bg-[#854dff] flex justify-center items-center absolute right-0 top-[50%] translate-y-[-50%] z-20 cursor-pointer hover:bg-black transition-colors">
+          <img class="w-[25px] sm:w-[35px]" src="assets/images/icon-arrow.svg" alt="">
+        </div>
+        <div class="divider-line w-full h-[1px] bg-[#dbdbdb] absolute left-0 top-[50%] translate-y-[-50%] z-10"></div>
+      </div>
+      <div class="result-item">
+        <div class="years-result-container mb-[-20px] sm:mb-[-25px]">
+          <p class="text-black text-[48px] sm:text-[60px] md:text-[90px] italic font-extrabold"><span class="user-year date-span text-[#854dff]">--</span> years</p>
+        </div>
+        <div class="months-result-container mb-[-20px] sm:mb-[-25px]">
+          <p class="text-black text-[48px] sm:text-[60px] md:text-[90px] italic font-extrabold"><span class="user-month date-span text-[#854dff]">--</span> months</p>
+        </div>
+        <div class="days-result-container">
+          <p class="text-black text-[48px] sm:text-[60px] md:text-[90px] italic font-extrabold"><span class="user-day date-span text-[#854dff]">--</span> days</p>
+        </div>
+      </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
